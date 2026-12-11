@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# pnpm local store
+.pnpm-store/
+
+# build output
+dist/
+dist-ssr/
+
+# misc
+.ignored/
+*.local
+*.log
+.DS_Store
